@@ -2,4 +2,4 @@ This page is intended to display the project report PDF for the Moniz & Cerqueir
 
 Please see the article, attached below:
 
-[Darius Irani - A Review and Implementation of ATOMIC Auto-Resampling for Unbalanced Classes.pdf](https://github.com/user-attachments/files/20008505/Darius.Irani.-.A.Review.and.Implementation.of.ATOMIC.Auto-Resampling.for.Unbalanced.Classes.pdf)
+[Darius Irani - A Review and Implementation of ATOMIC Auto-Resampling for Unbalanced Classes.pdf](https://github.com/user-attachments/files/20008521/Darius.Irani.-.A.Review.and.Implementation.of.ATOMIC.Auto-Resampling.for.Unbalanced.Classes.pdf)
